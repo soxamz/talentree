@@ -2,7 +2,7 @@
 
 Teach what you know. Learn what you love.
 
-Talentree (`talentree`) connects people who teach each other for free. Read [the product plan](docs/01-product-plan.md) for assumptions and [the delivery review](docs/delivery-review.md) for phase dependencies. The current assignment covers analysis, agent rules and skills only. A later implementation request can activate the roadmap. A plan or skill invocation alone never authorizes building pages, deploying or contacting people.
+Talentree (`talentree`) connects people who teach each other for free. Read [the product plan](docs/01-product-plan.md) for assumptions and [the delivery review](docs/delivery-review.md) for phase dependencies. The current checkout includes the landing page and an interactive dashboard demo. See [the dashboard API](docs/05-api.md) for demo boundaries and [the wireframes](docs/wireframes.md) for the information layout.
 
 ## Product constraints
 
@@ -12,16 +12,16 @@ Talentree (`talentree`) connects people who teach each other for free. Read [the
 
 ## Repository and commands
 
-The baseline has App Router in `src/app`, reusable UI in `src/components` and utilities in `src/lib`. Planned additions are pure domains in `src/lib`, tunable weights in `src/config`, server services and providers in `src/server`, schema, migrations and seed in `prisma`, suites in `tests` and CI in `.github/workflows`. Keep this guide current when paths or scripts change.
+App Router lives in `src/app`, reusable UI in `src/components`, dashboard views in `src/components/dashboard`, pure helpers in `src/lib`, weights in `src/config`, shared records in `src/types`, server services and providers in `src/server` and tests in `tests`. The demo seed is in `src/server/demo`. The production roadmap adds database migrations and CI.
 
-| Operation | Current starter | Implementation target |
-| --- | --- | --- |
-| Install | `bun install --frozen-lockfile` | `npm install` then `npm ci` on clean checkouts |
-| Develop / build | `bun run dev`, `bun run build` | `npm run dev`, `npm run build` |
-| Lint / format | `bun run lint`, `bun run format` (Biome) | `npm run lint`, `npm run format` (ESLint, Prettier) |
-| Typecheck / unit and integration | No scripts | `npm run typecheck`, `npm run test` |
-| Browser | No script | `npm run e2e` |
-| Local database | No scripts | `npm run db:migrate`, `npm run db:seed` |
+| Operation | Command |
+| --- | --- |
+| Install | `bun install --frozen-lockfile` |
+| Develop / build | `npm run dev`, `npm run build` |
+| Lint / format | `npm run lint`, `npm run format` (Biome) |
+| Typecheck / tests | `npm run typecheck`, `npm run test` |
+| Browser | `npx playwright install chromium`, then `npm run build` and `npm run e2e` |
+| Database | The temporary demo seeds at runtime. The planned production scripts are `npm run db:migrate` and `npm run db:seed`. |
 
 ## Engineering and teamwork
 
