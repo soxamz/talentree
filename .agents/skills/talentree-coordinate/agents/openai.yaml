@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talentree Coordinate"
+  short_description: "Plan Talentree phase ownership and handoffs"
+  default_prompt: "Use $talentree-coordinate to plan Talentree phase ownership and handoffs for the current task."

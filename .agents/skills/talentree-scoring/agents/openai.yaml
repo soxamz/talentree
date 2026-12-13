@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talentree Scoring"
+  short_description: "Check matching, progress and time calculations"
+  default_prompt: "Use $talentree-scoring to check matching, progress and time calculations for the current task."

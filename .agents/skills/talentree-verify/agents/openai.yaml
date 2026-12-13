@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talentree Verify"
+  short_description: "Verify Talentree phase gates and release evidence"
+  default_prompt: "Use $talentree-verify to verify Talentree phase gates and release evidence for the current task."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talentree Grill"
+  short_description: "Challenge Talentree requirements before building"
+  default_prompt: "Use $talentree-grill to challenge Talentree requirements before building for the current task."

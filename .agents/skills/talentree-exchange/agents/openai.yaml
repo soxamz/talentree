@@ -1,0 +1,4 @@
+interface:
+  display_name: "Talentree Exchange"
+  short_description: "Review swap transitions and privacy boundaries"
+  default_prompt: "Use $talentree-exchange to review swap transitions and privacy boundaries for the current task."
